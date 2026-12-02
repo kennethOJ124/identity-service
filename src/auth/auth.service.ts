@@ -11,7 +11,7 @@ import { SessionsRepository } from '../sessions/sessions.repository.js';
 import { UsersRepository } from '../users/users.repository.js';
 import type { UserRow } from '../users/users.repository.js';
 import type { RegisterDto } from './dto/register.dto.js';
-import { nextFailedLoginState } from './login.lock.js';
+import { nextFailedLoginState } from './login-lock.js';
 
 export interface PublicUser {
   id: string;
