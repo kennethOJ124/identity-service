@@ -5,6 +5,10 @@ import helmet from 'helmet';
 
 export function configureApp(app: INestApplication): void {
   app.setGlobalPrefix('api/v1');
+  app.enableCors({
+    origin: process.env.FRONTEND_ORIGIN ?? 'http://localhost:3001',
+    credentials: true,
+  });
   app.use(helmet());
   app.use(cookieParser());
   app.useGlobalPipes(
